@@ -1,0 +1,6 @@
+{
+  "name": "Sea Millenium Trade (SMT)",
+  "description": "FMCG product-selling, wholesale, retail, and distribution web application for Sea Millenium Trade (M) Sdn Bhd",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
