@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useApp } from '../../context/AppContext';
+import { Logo } from './Logo';
 import { 
   Search, 
   ShoppingBag, 
@@ -116,34 +117,9 @@ export const Header: React.FC<HeaderProps> = ({
           {/* BRAND LOGO AREA */}
           <div 
             onClick={() => handleNavClick('/')}
-            className="flex items-center gap-3 cursor-pointer group shrink-0"
+            className="flex items-center cursor-pointer group shrink-0 hover:scale-[1.01] transition-transform"
           >
-            {/* Logo Image */}
-            <div className="relative w-12 h-12 rounded-xl bg-slate-900 flex items-center justify-center p-1 overflow-hidden shadow-md group-hover:scale-105 transition-transform">
-              <img 
-                src={settings.logoUrl} 
-                alt="Sea Millenium Trade SMT Logo" 
-                className="w-full h-full object-contain"
-                referrerPolicy="no-referrer"
-                onError={(e) => {
-                  // Fallback logo graphics if image URL fails
-                  (e.target as HTMLElement).style.display = 'none';
-                }}
-              />
-              <div className="absolute inset-0 bg-gradient-to-tr from-emerald-600/30 to-blue-600/20 pointer-events-none" />
-            </div>
-
-            <div className="flex flex-col">
-              <span className="text-xl font-extrabold text-slate-900 tracking-tight leading-none group-hover:text-blue-900 transition-colors">
-                SEA MILLENIUM TRADE
-              </span>
-              <div className="flex items-center gap-2 mt-0.5">
-                <span className="text-xs font-bold text-emerald-600 tracking-wider">SMT</span>
-                <span className="text-[11px] text-slate-500 font-medium tracking-wide uppercase truncate max-w-[220px]">
-                  {settings.tagline}
-                </span>
-              </div>
-            </div>
+            <Logo size="md" imageSrc={settings.logoUrl} />
           </div>
 
           {/* CENTER DESKTOP NAVIGATION LINKS */}

@@ -20,16 +20,16 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               onClick={() => onNavigate('/')}
               className="flex items-center gap-3 cursor-pointer group"
             >
-              <div className="w-12 h-12 rounded-xl bg-slate-800 p-1 flex items-center justify-center border border-slate-700">
+              <div className="h-12 flex items-center justify-start py-1">
                 <img 
-                  src={settings.logoUrl} 
-                  alt="SMT Logo" 
-                  className="w-full h-full object-contain"
+                  src="/smt_globe.svg" 
+                  alt="SMT Logo Emblem" 
+                  className="h-full object-contain filter drop-shadow-md group-hover:scale-105 transition-transform"
                   referrerPolicy="no-referrer"
                 />
               </div>
               <div>
-                <h3 className="text-lg font-extrabold text-white tracking-tight">
+                <h3 className="text-lg font-extrabold text-white tracking-tight group-hover:text-emerald-400 transition-colors">
                   SEA MILLENIUM TRADE (M) SDN BHD
                 </h3>
                 <p className="text-xs text-emerald-400 font-bold tracking-wider uppercase">

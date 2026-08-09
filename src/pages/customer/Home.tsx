@@ -1,6 +1,7 @@
 import React from 'react';
 import { useApp } from '../../context/AppContext';
 import { ProductCard } from '../../components/common/ProductCard';
+import { Logo } from '../../components/common/Logo';
 import { Product } from '../../types';
 import { 
   ShieldCheck, 
@@ -100,19 +101,29 @@ export const Home: React.FC<HomeProps> = ({
               </div>
             </div>
 
-            {/* HERO RIGHT FEATURE HIGHLIGHT CARD */}
-            <div className="lg:col-span-5 bg-white/5 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/10 shadow-2xl space-y-6">
-              <div className="flex items-center gap-3 border-b border-white/10 pb-4">
-                <div className="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xl">
-                  SMT
+            {/* HERO RIGHT FEATURE HIGHLIGHT CARD WITH OFFICIAL BRAND LOGO */}
+            <div className="lg:col-span-5 bg-slate-900/80 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/15 shadow-2xl space-y-6">
+              {/* Official Brand Logo Card */}
+              <div className="bg-white p-6 rounded-2xl border border-slate-100 shadow-xl flex items-center justify-center">
+                <Logo size="lg" imageSrc="/smt_hero_logo.webp" />
+              </div>
+
+              <div className="space-y-3 text-xs text-slate-200">
+                <div className="flex items-center justify-between border-b border-white/10 pb-2">
+                  <span className="text-slate-400 font-medium">Official Company:</span>
+                  <span className="font-bold text-white text-right">SEA MILLENIUM TRADE (M) SDN BHD</span>
                 </div>
-                <div>
-                  <h3 className="text-base font-extrabold text-white">SEA MILLENIUM TRADE</h3>
-                  <p className="text-xs text-slate-400">Malaysian FMCG Importer & Distributor</p>
+                <div className="flex items-center justify-between border-b border-white/10 pb-2">
+                  <span className="text-slate-400 font-medium">Business Focus:</span>
+                  <span className="font-bold text-emerald-400">Global FMCG Importer & Distributor</span>
+                </div>
+                <div className="flex items-center justify-between border-b border-white/10 pb-2">
+                  <span className="text-slate-400 font-medium">Established:</span>
+                  <span className="font-bold text-white">Since 2001 (Shah Alam, Selangor)</span>
                 </div>
               </div>
 
-              <div className="space-y-4 text-xs text-slate-300">
+              <div className="space-y-2 text-xs text-slate-300">
                 <div className="p-3 bg-white/5 rounded-xl border border-white/5">
                   <span className="font-bold text-white block">📦 Direct Carton Wholesale Supply</span>
                   <span>Supplying grocery shops, mini markets, and wholesalers with top brand beverages, snacks, and cosmetics.</span>
@@ -126,9 +137,9 @@ export const Home: React.FC<HomeProps> = ({
 
               <button
                 onClick={() => onNavigate('/promotions')}
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2 transition-colors"
+                className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2 transition-colors shadow-md"
               >
-                <Gift className="w-4 h-4 text-emerald-400" />
+                <Gift className="w-4 h-4 text-emerald-300" />
                 View Current FOC Promotions →
               </button>
             </div>

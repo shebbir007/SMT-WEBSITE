@@ -15,7 +15,7 @@ export const initialSettings: WebsiteSettings = {
   companyName: 'SEA MILLENIUM TRADE (M) SDN BHD',
   shortName: 'SMT',
   tagline: 'YOUR GLOBAL FMCG PARTNER SINCE 2001',
-  logoUrl: '/assets/images/smt_company_logo_1786272391683.jpg',
+  logoUrl: '/smt_brand_logo.webp',
   announcementBarText: 'SEA MILLENIUM TRADE (M) SDN BHD — YOUR GLOBAL FMCG PARTNER SINCE 2001',
   address: 'Lot 1024, Jalan Distribution 2, Kawasan Perindustrian FMCG, 40000 Shah Alam, Selangor, Malaysia',
   phone: '+60 3-5569 8821',

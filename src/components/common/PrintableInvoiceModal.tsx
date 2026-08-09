@@ -49,23 +49,17 @@ export const PrintableInvoiceModal: React.FC<PrintableInvoiceModalProps> = ({ or
           
           {/* INVOICE HEADER */}
           <div className="flex flex-col sm:flex-row justify-between items-start gap-4 pb-6 border-b border-slate-200">
-            <div className="flex items-center gap-3">
-              <div className="w-14 h-14 rounded-xl bg-slate-900 p-1 flex items-center justify-center shrink-0">
+            <div className="flex items-center gap-4">
+              <div className="h-16 flex items-center justify-center shrink-0">
                 <img 
-                  src={settings.logoUrl} 
-                  alt="SMT Logo" 
-                  className="w-full h-full object-contain"
+                  src="/smt_logo.svg" 
+                  alt="Sea Millenium Trade (M) Sdn Bhd Logo" 
+                  className="h-full max-w-[280px] object-contain"
                   referrerPolicy="no-referrer"
                 />
               </div>
-              <div>
-                <h1 className="text-lg font-black text-slate-900 tracking-tight leading-none">
-                  {settings.companyName}
-                </h1>
-                <p className="text-xs text-emerald-600 font-bold uppercase tracking-wider mt-1">
-                  {settings.tagline}
-                </p>
-                <p className="text-[11px] text-slate-500 mt-1">
+              <div className="hidden sm:block border-l border-slate-200 pl-4 py-1">
+                <p className="text-[11px] text-slate-500 font-medium">
                   {settings.address}
                 </p>
                 <p className="text-[11px] text-slate-500">
